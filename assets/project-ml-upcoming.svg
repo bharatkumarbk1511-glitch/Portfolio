@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="ml-title">
+  <title id="ml-title">Upcoming Machine Learning Project Visual</title>
+  <rect width="800" height="500" fill="#E6E4DA" />
+  <!-- Abstract Neural Network / Data Nodes -->
+  <g stroke="#4A5D23" stroke-width="2" stroke-opacity="0.35">
+    <line x1="180" y1="150" x2="400" y2="120" />
+    <line x1="180" y1="150" x2="400" y2="250" />
+    <line x1="180" y1="150" x2="400" y2="380" />
+    <line x1="180" y1="350" x2="400" y2="120" />
+    <line x1="180" y1="350" x2="400" y2="250" />
+    <line x1="180" y1="350" x2="400" y2="380" />
+    <line x1="400" y1="120" x2="620" y2="250" />
+    <line x1="400" y1="250" x2="620" y2="250" />
+    <line x1="400" y1="380" x2="620" y2="250" />
+  </g>
+  <circle cx="180" cy="150" r="22" fill="#181A17" />
+  <circle cx="180" cy="350" r="22" fill="#181A17" />
+  <circle cx="400" cy="120" r="24" fill="#4A5D23" />
+  <circle cx="400" cy="250" r="28" fill="#C7E84A" stroke="#181A17" stroke-width="2" />
+  <circle cx="400" cy="380" r="24" fill="#4A5D23" />
+  <circle cx="620" cy="250" r="32" fill="#181A17" />
+  <circle cx="620" cy="250" r="12" fill="#C7E84A" />
+  <!-- Status Pill -->
+  <rect x="290" y="424" width="220" height="36" rx="18" fill="#181A17" />
+  <text x="400" y="447" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#C7E84A">ML LAB · IN PROGRESS</text>
+</svg>

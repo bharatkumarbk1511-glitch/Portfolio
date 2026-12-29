@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" width="480" height="560" role="img" aria-labelledby="profile-title">
+  <title id="profile-title">Bharat Kumar Profile Portrait Placeholder</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EAE6DC" />
+      <stop offset="100%" stop-color="#DCD6C8" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A5D23" />
+      <stop offset="100%" stop-color="#354417" />
+    </linearGradient>
+  </defs>
+  <rect width="480" height="560" fill="url(#bgGrad)" />
+  <circle cx="380" cy="110" r="64" fill="#C7E84A" opacity="0.35" />
+  <circle cx="100" cy="460" r="90" fill="#4A5D23" opacity="0.1" />
+  <!-- Stylized editorial portrait silhouette -->
+  <circle cx="240" cy="205" r="72" fill="url(#accentGrad)" />
+  <path d="M104 490 C104 370, 165 316, 240 316 C315 316, 376 370, 376 490 Z" fill="#181A17" />
+  <!-- Subtle initials badge -->
+  <rect x="168" y="420" width="144" height="36" rx="18" fill="#F7F5F0" opacity="0.92" />
+  <text x="240" y="443" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" letter-spacing="1.5" fill="#181A17">REPLACE PHOTO</text>
+</svg>

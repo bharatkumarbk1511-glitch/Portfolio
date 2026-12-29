@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Bharat Kumar — Second-year BTech Computer Science student at Medhavi Skills University, passionate about Python, Data Science, Machine Learning, and Software Development."
+  />
+  <meta name="theme-color" content="#F7F5F0" />
+  <title>Bharat Kumar — Computer Science &amp; Data Science Portfolio</title>
+
+  <!-- Editorial Typography: Syne (Display), Plus Jakarta Sans (Body), JetBrains Mono (Labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Accessible Skip Link -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Site Header & Responsive Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner container">
+      <a class="site-logo" href="#hero" aria-label="Bharat Kumar home">
+        <span class="logo-mark" aria-hidden="true">BK</span>
+        <span class="logo-text">Bharat Kumar</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#education">Education</a></li>
+          <li><a class="nav-link nav-cta" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero section" id="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill reveal" data-reveal>
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Internships &middot; Data Science &amp; Python</span>
+          </div>
+
+          <p class="hero-greeting reveal" data-reveal>Hello, I'm Bharat Kumar.</p>
+
+          <h1 id="hero-heading" class="hero-title reveal" data-reveal>
+            Building Intelligent Solutions Through <span class="accent-underline">Code &amp; Data.</span>
+          </h1>
+
+          <p class="hero-intro reveal" data-reveal>
+            Second-year BTech Computer Science student at Medhavi Skills University.
+            I combine Python, data analysis, and software development to turn raw data
+            and ideas into practical, well-crafted applications.
+          </p>
+
+          <div class="hero-actions reveal" data-reveal>
+            <a class="btn btn-primary" href="#projects">
+              <span>Explore My Work</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="#contact">Contact Me</a>
+          </div>
+
+          <div class="hero-meta reveal" data-reveal>
+            <span class="meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              Pune, Maharashtra, India
+            </span>
+            <span class="meta-divider" aria-hidden="true">/</span>
+            <span class="meta-item">BTech CS &middot; Second Year</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" data-reveal>
+          <div class="portrait-frame">
+            <img
+              src="assets/profile.jpg"
+              alt="Portrait of Bharat Kumar"
+              class="portrait-img"
+              width="764"
+              height="1024"
+              fetchpriority="high"
+            />
+            <div class="portrait-badge" aria-hidden="true">
+              <span class="badge-label">Focus</span>
+              <span class="badge-value">ML &amp; Python</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section class="about section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal" data-reveal>
+          <span class="section-kicker">01 / About Me</span>
+          <h2 id="about-heading" class="section-title">Curiosity-driven engineering &amp; analytical thinking.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative reveal" data-reveal>
+            <p class="lead-text">
+              I'm a second-year Computer Science student pursuing my BTech at
+              <strong>Medhavi Skills University</strong>, based in Pune, Maharashtra, India.
+            </p>
+            <p>
+              My core interests lie at the intersection of <strong>Data Science</strong>,
+              <strong>Machine Learning</strong>, and <strong>Software Development</strong>.
+              Whether I'm cleaning datasets, exploring patterns, or building responsive web tools,
+              I focus on writing clean code and creating solutions that are genuinely useful.
+            </p>
+          </div>
+
+          <ul class="about-pillars" role="list">
+            <li class="pillar-card reveal" data-reveal>
+              <span class="pillar-num" aria-hidden="true">01</span>
+              <div>
+                <h3>Problem Solving with Python</h3>
+                <p>I enjoy breaking down complex problems and writing clear, efficient Python scripts and workflows.</p>
+              </div>
+            </li>
+            <li class="pillar-card reveal" data-reveal>
+              <span class="pillar-num" aria-hidden="true">02</span>
+              <div>
+                <h3>Exploring New Technologies</h3>
+                <p>I actively experiment with modern data tools, APIs, and machine learning frameworks.</p>
+              </div>
+            </li>
+            <li class="pillar-card reveal" data-reveal>
+              <span class="pillar-num" aria-hidden="true">03</span>
+              <div>
+                <h3>Building Practical Projects</h3>
+                <p>I learn best by shipping real-world tools—from expense trackers to API-powered web apps.</p>
+              </div>
+            </li>
+            <li class="pillar-card reveal" data-reveal>
+              <span class="pillar-num" aria-hidden="true">04</span>
+              <div>
+                <h3>Teamwork &amp; Continuous Learning</h3>
+                <p>I believe strong collaboration and steady iteration lead to better engineering outcomes.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section class="skills section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal" data-reveal>
+          <span class="section-kicker">02 / Technical Toolkit</span>
+          <h2 id="skills-heading" class="section-title">Skills &amp; Technologies</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-group reveal" data-reveal>
+            <div class="skill-group-head">
+              <span class="skill-tag-dot" aria-hidden="true"></span>
+              <h3>Programming</h3>
+            </div>
+            <ul class="skill-list" role="list">
+              <li class="skill-pill">Python</li>
+              <li class="skill-pill">SQL</li>
+            </ul>
+          </article>
+
+          <article class="skill-group reveal" data-reveal>
+            <div class="skill-group-head">
+              <span class="skill-tag-dot" aria-hidden="true"></span>
+              <h3>Data Science</h3>
+            </div>
+            <ul class="skill-list" role="list">
+              <li class="skill-pill">NumPy</li>
+              <li class="skill-pill">Pandas</li>
+              <li class="skill-pill">Matplotlib</li>
+              <li class="skill-pill">Seaborn</li>
+            </ul>
+          </article>
+
+          <article class="skill-group reveal" data-reveal>
+            <div class="skill-group-head">
+              <span class="skill-tag-dot" aria-hidden="true"></span>
+              <h3>Data Visualization</h3>
+            </div>
+            <ul class="skill-list" role="list">
+              <li class="skill-pill">Tableau</li>
+              <li class="skill-pill">Google Sheets</li>
+            </ul>
+          </article>
+
+          <article class="skill-group reveal" data-reveal>
+            <div class="skill-group-head">
+              <span class="skill-tag-dot" aria-hidden="true"></span>
+              <h3>Web Development</h3>
+            </div>
+            <ul class="skill-list" role="list">
+              <li class="skill-pill">HTML</li>
+              <li class="skill-pill">CSS</li>
+              <li class="skill-pill">JavaScript</li>
+            </ul>
+          </article>
+
+          <article class="skill-group skill-group-highlight reveal" data-reveal>
+            <div class="skill-group-head">
+              <span class="skill-tag-dot accent" aria-hidden="true"></span>
+              <h3>Currently Learning</h3>
+            </div>
+            <ul class="skill-list" role="list">
+              <li class="skill-pill">Machine Learning</li>
+              <li class="skill-pill">Deep Learning</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section class="projects section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal" data-reveal>
+          <span class="section-kicker">03 / Selected Work</span>
+          <h2 id="projects-heading" class="section-title">Featured Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: PaisaWaisa -->
+          <article class="project-card project-card-featured reveal" data-reveal data-tilt>
+            <div class="project-media">
+              <img
+                src="assets/project-paisawaisa.svg"
+                alt="PaisaWaisa Expense Tracker interface preview"
+                width="800"
+                height="500"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-index">01</span>
+                <span class="project-status status-live">Live Project</span>
+              </div>
+              <h3 class="project-title">PaisaWaisa – Expense Tracker</h3>
+              <p class="project-desc">
+                A personal finance application for tracking income, expenses, and understanding
+                daily spending habits with a clean, intuitive interface.
+              </p>
+              <ul class="project-tags" role="list">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  class="btn btn-primary btn-sm"
+                  href="https://paisa-waisa.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span>Live Demo</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                </a>
+                <a
+                  class="btn btn-ghost btn-sm"
+                  href="https://github.com/bharatkumarbk1511-glitch/PaisaWaisa"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span>GitHub</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: GitHub Developer Explorer -->
+          <article class="project-card reveal" data-reveal data-tilt>
+            <div class="project-media">
+              <img
+                src="assets/project-github-explorer.svg"
+                alt="GitHub Developer Explorer application preview"
+                width="800"
+                height="500"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-index">02</span>
+                <span class="project-status">Web &amp; API</span>
+              </div>
+              <h3 class="project-title">GitHub Developer Explorer</h3>
+              <p class="project-desc">
+                A web application that uses the GitHub API to search and explore developer profiles,
+                repositories, and public activity.
+              </p>
+              <ul class="project-tags" role="list">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>GitHub API</li>
+              </ul>
+              <div class="project-links">
+                <span class="project-note">Repository &amp; demo links will be added soon.</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Upcoming Machine Learning Project -->
+          <article class="project-card project-card-upcoming reveal" data-reveal data-tilt>
+            <div class="project-media">
+              <img
+                src="assets/project-ml-upcoming.svg"
+                alt="Upcoming Machine Learning project conceptual diagram"
+                width="800"
+                height="500"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-index">03</span>
+                <span class="project-status status-upcoming">Upcoming</span>
+              </div>
+              <h3 class="project-title">Upcoming Machine Learning Project</h3>
+              <p class="project-desc">
+                A placeholder for my upcoming Data Science and Machine Learning project—exploring
+                predictive modeling, feature engineering, and visual evaluation.
+              </p>
+              <ul class="project-tags" role="list">
+                <li>Python</li>
+                <li>NumPy</li>
+                <li>Pandas</li>
+                <li>Machine Learning</li>
+              </ul>
+              <div class="project-links">
+                <span class="project-note">Currently in development.</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION SECTION ==================== -->
+    <section class="education section" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header reveal" data-reveal>
+          <span class="section-kicker">04 / Academic Background</span>
+          <h2 id="education-heading" class="section-title">Education</h2>
+        </div>
+
+        <div class="education-timeline">
+          <article class="edu-card reveal" data-reveal>
+            <div class="edu-marker" aria-hidden="true">
+              <span class="edu-dot"></span>
+              <span class="edu-line"></span>
+            </div>
+            <div class="edu-content">
+              <div class="edu-header">
+                <span class="edu-year">Second Year &middot; Present</span>
+                <span class="edu-location">Pune, Maharashtra, India</span>
+              </div>
+              <h3 class="edu-degree">BTech – Computer Science</h3>
+              <p class="edu-institution">Medhavi Skills University</p>
+              <p class="edu-focus">
+                Focusing on core computer science fundamentals, Python programming, database querying with SQL,
+                and applied data science &amp; machine learning.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="contact section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-panel reveal" data-reveal>
+          <div class="contact-lead">
+            <span class="section-kicker">05 / Get In Touch</span>
+            <h2 id="contact-heading" class="contact-title">Let's Build Something Together.</h2>
+            <p class="contact-sub">
+              I'm actively looking for Data Science, Python Developer, and Machine Learning internship
+              opportunities. Feel free to reach out by email or connect on GitHub.
+            </p>
+          </div>
+
+          <div class="contact-details">
+            <div class="contact-card">
+              <span class="contact-label">Email</span>
+              <div class="email-row">
+                <a class="contact-value contact-link" href="mailto:bharatkumarbk1511@gmail.com">
+                  bharatkumarbk1511@gmail.com
+                </a>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  id="copy-email-btn"
+                  data-email="bharatkumarbk1511@gmail.com"
+                  aria-label="Copy email address to clipboard"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                  </svg>
+                  <span id="copy-email-label">Copy</span>
+                </button>
+              </div>
+              <span class="sr-only" id="copy-status" role="status" aria-live="polite"></span>
+            </div>
+
+            <div class="contact-card">
+              <span class="contact-label">GitHub</span>
+              <a
+                class="contact-value contact-link"
+                href="https://github.com/bharatkumarbk1511-glitch"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                github.com/bharatkumarbk1511-glitch
+              </a>
+            </div>
+
+            <div class="contact-card">
+              <span class="contact-label">LinkedIn</span>
+              <a
+                class="contact-value contact-link"
+                href="https://www.linkedin.com/feed/foryou/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open Bharat Kumar's LinkedIn profile"
+              >
+                Bharat Kumar
+              </a>
+            </div>
+
+            <div class="contact-card">
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Pune, Maharashtra, India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2026 Bharat Kumar. Crafted with HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+      <a class="footer-top" href="#hero">
+        <span>Back to top</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="12" y1="19" x2="12" y2="5" />
+          <polyline points="5 12 12 5 19 12" />
+        </svg>
+      </a>
+    </div>
+  </footer>
+</body>
+</html>

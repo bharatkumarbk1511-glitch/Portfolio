@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="pw-title">
+  <title id="pw-title">PaisaWaisa Expense Tracker Preview</title>
+  <rect width="800" height="500" fill="#EFECE4" />
+  <!-- Subtle editorial grid -->
+  <g stroke="#181A17" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="100" x2="800" y2="100" />
+    <line x1="0" y1="200" x2="800" y2="200" />
+    <line x1="0" y1="300" x2="800" y2="300" />
+    <line x1="0" y1="400" x2="800" y2="400" />
+    <line x1="200" y1="0" x2="200" y2="500" />
+    <line x1="400" y1="0" x2="400" y2="500" />
+    <line x1="600" y1="0" x2="600" y2="500" />
+  </g>
+  <!-- App Window Mockup -->
+  <rect x="72" y="56" width="656" height="388" rx="20" fill="#F7F5F0" stroke="#181A17" stroke-opacity="0.12" stroke-width="2" />
+  <!-- Top Bar -->
+  <circle cx="106" cy="86" r="6" fill="#181A17" opacity="0.25" />
+  <circle cx="128" cy="86" r="6" fill="#181A17" opacity="0.25" />
+  <circle cx="150" cy="86" r="6" fill="#4A5D23" />
+  <rect x="540" y="74" width="152" height="24" rx="12" fill="#C7E84A" />
+  <text x="616" y="90" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#181A17">PAISAWAISA</text>
+  <!-- Balance Card -->
+  <rect x="104" y="124" width="260" height="132" rx="16" fill="#181A17" />
+  <text x="128" y="156" font-family="system-ui, sans-serif" font-size="12" fill="#EAE6DC" opacity="0.75">TOTAL BALANCE</text>
+  <text x="128" y="200" font-family="system-ui, sans-serif" font-size="32" font-weight="700" fill="#F7F5F0">₹42,850</text>
+  <rect x="128" y="218" width="96" height="22" rx="11" fill="#C7E84A" />
+  <text x="176" y="233" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#181A17">+14.2% Saved</text>
+  <!-- Spending Chart Card -->
+  <rect x="384" y="124" width="312" height="132" rx="16" fill="#EAE6DC" />
+  <text x="408" y="154" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#181A17">WEEKLY SPENDING</text>
+  <rect x="412" y="198" width="24" height="36" rx="6" fill="#4A5D23" opacity="0.45" />
+  <rect x="452" y="176" width="24" height="58" rx="6" fill="#4A5D23" opacity="0.7" />
+  <rect x="492" y="188" width="24" height="46" rx="6" fill="#4A5D23" opacity="0.55" />
+  <rect x="532" y="164" width="24" height="70" rx="6" fill="#4A5D23" />
+  <rect x="572" y="192" width="24" height="42" rx="6" fill="#C7E84A" />
+  <rect x="612" y="170" width="24" height="64" rx="6" fill="#4A5D23" opacity="0.8" />
+  <rect x="652" y="206" width="24" height="28" rx="6" fill="#4A5D23" opacity="0.4" />
+  <!-- Transaction Rows -->
+  <rect x="104" y="276" width="592" height="44" rx="12" fill="#EAE6DC" opacity="0.65" />
+  <circle cx="132" cy="298" r="10" fill="#4A5D23" />
+  <rect x="156" y="292" width="140" height="12" rx="6" fill="#181A17" opacity="0.75" />
+  <rect x="610" y="292" width="64" height="12" rx="6" fill="#4A5D23" />
+
+  <rect x="104" y="332" width="592" height="44" rx="12" fill="#EAE6DC" opacity="0.65" />
+  <circle cx="132" cy="354" r="10" fill="#C7E84A" />
+  <rect x="156" y="348" width="180" height="12" rx="6" fill="#181A17" opacity="0.75" />
+  <rect x="622" y="348" width="52" height="12" rx="6" fill="#181A17" opacity="0.5" />
+</svg>
